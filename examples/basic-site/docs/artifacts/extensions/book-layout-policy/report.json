@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-05-30T17:03:19.687Z",
+  "extension": "book-layout-policy",
+  "filesScanned": 1,
+  "requiredSections": [
+    "Purpose",
+    "When To Use It",
+    "Prerequisites",
+    "Exact Steps",
+    "Expected Outcome",
+    "Failure Cases / Recovery",
+    "Related Links"
+  ],
+  "violations": []
+}

@@ -1,0 +1,15 @@
+{
+  "failOnViolation": false,
+  "requiredSections": [
+    "Purpose",
+    "When To Use It",
+    "Prerequisites",
+    "Exact Steps",
+    "Expected Outcome",
+    "Failure Cases / Recovery",
+    "Related Links"
+  ],
+  "targets": [
+    "README.md"
+  ]
+}

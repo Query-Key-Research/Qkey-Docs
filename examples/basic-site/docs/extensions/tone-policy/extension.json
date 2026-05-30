@@ -1,0 +1,6 @@
+{
+  "id": "tone-policy",
+  "version": "1.0.0",
+  "required": false,
+  "description": "Flags banned marketing and indirect phrasing in docs content."
+}

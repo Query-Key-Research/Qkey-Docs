@@ -1,0 +1,12 @@
+{
+  "pages": {
+    "getting-started/basics/install": {
+      "tokens": "install the engine and point it at your markdown content.",
+      "summary": "# Install Install the engine and point it at your markdown content."
+    },
+    "getting-started/basics/author": {
+      "tokens": "author example docs team book updated 2026-04-21",
+      "summary": "# Author **Author:** Example Docs Team **Book Updated:** 2026-04-21"
+    }
+  }
+}

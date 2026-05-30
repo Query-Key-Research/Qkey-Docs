@@ -1,0 +1,30 @@
+[
+  {
+    "name": "@docs-engine/core",
+    "version": "0.1.0",
+    "description": "Core build and manifest logic for Docs Engine.",
+    "author": "QueryKey.com",
+    "license": "MIT"
+  },
+  {
+    "name": "@docs-engine/cli",
+    "version": "0.1.0",
+    "description": "CLI for building and packaging Docs Engine projects.",
+    "author": "QueryKey.com",
+    "license": "MIT"
+  },
+  {
+    "name": "@docs-engine/runtime",
+    "version": "0.1.0",
+    "description": "Browser runtime assets for Docs Engine.",
+    "author": "QueryKey.com",
+    "license": "MIT"
+  },
+  {
+    "name": "@docs-engine/theme-default",
+    "version": "0.1.0",
+    "description": "Default CSS theme package for Docs Engine.",
+    "author": "QueryKey.com",
+    "license": "MIT"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "id": "book-layout-policy",
+  "version": "1.0.0",
+  "required": false,
+  "description": "Checks standard sections on book landing pages."
+}

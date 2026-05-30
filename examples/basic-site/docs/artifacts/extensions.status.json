@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-05-30T17:03:19.690Z",
+  "extensions": [
+    {
+      "extension": "book-layout-policy",
+      "status": "ok",
+      "required": false,
+      "generatedAt": "2026-05-30T17:03:19.688Z",
+      "report": "extensions/book-layout-policy/report.json",
+      "violations": 0
+    },
+    {
+      "extension": "tone-policy",
+      "status": "ok",
+      "required": false,
+      "generatedAt": "2026-05-30T17:03:19.690Z",
+      "report": "extensions/tone-policy/report.json",
+      "violations": 0
+    }
+  ]
+}

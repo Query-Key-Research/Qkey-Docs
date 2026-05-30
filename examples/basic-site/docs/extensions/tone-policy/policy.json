@@ -1,0 +1,45 @@
+{
+  "failOnViolation": false,
+  "rules": [
+    {
+      "id": "indirect-consider",
+      "pattern": "\\byou may wish to\\b",
+      "message": "Prefer direct guidance such as 'Do X'."
+    },
+    {
+      "id": "indirect-might-want",
+      "pattern": "\\byou might want to consider\\b",
+      "message": "Prefer direct guidance such as 'Do X'."
+    },
+    {
+      "id": "marketing-world-class",
+      "pattern": "\\bworld-class\\b",
+      "message": "Avoid marketing-heavy claims."
+    },
+    {
+      "id": "marketing-best-in-class",
+      "pattern": "\\bbest-in-class\\b",
+      "message": "Avoid marketing-heavy claims."
+    },
+    {
+      "id": "marketing-revolutionary",
+      "pattern": "\\brevolutionary\\b",
+      "message": "Keep claims factual."
+    },
+    {
+      "id": "marketing-cutting-edge",
+      "pattern": "\\bcutting-edge\\b",
+      "message": "Keep claims factual."
+    },
+    {
+      "id": "marketing-seamless",
+      "pattern": "\\bseamless\\b",
+      "message": "Avoid vague claims."
+    },
+    {
+      "id": "marketing-state-of-the-art",
+      "pattern": "\\bstate-of-the-art\\b",
+      "message": "Keep claims factual."
+    }
+  ]
+}

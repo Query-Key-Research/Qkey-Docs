@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "format": "QkeyDocFormat",
+    "version": "1.0",
+    "specVersion": "1.0",
+    "generatedAt": "2026-05-30T17:03:19.675Z",
+    "engineVersion": "local-dev",
+    "capabilities": "author,updatedAt,autoPages,chapterOverview,artifacts,extensions,preflightWarnings",
+    "siteTitle": "Example Docs"
+  },
+  "docs": {
+    "books": {
+      "getting-started": {
+        "title": "Getting Started",
+        "order": 1,
+        "chapters": {
+          "basics": {
+            "title": "Basics",
+            "order": 1,
+            "pages": {
+              "install": {
+                "title": "Install",
+                "order": 1,
+                "headings": [
+                  "install"
+                ],
+                "body": "# Install\n\nInstall the engine and point it at your markdown content.",
+                "updatedAt": "2026-04-21T00:34:10.247Z",
+                "author": "Docs Team"
+              },
+              "author": {
+                "title": "Author",
+                "order": 9999,
+                "headings": [
+                  "author"
+                ],
+                "body": "# Author\n\n**Author:** Example Docs Team\n\n**Book Updated:** 2026-04-21",
+                "updatedAt": "2026-04-21T00:34:10.248Z",
+                "author": "Example Docs Team"
+              }
+            }
+          }
+        },
+        "body": "# Getting Started\n\nThis is a small example site for the standalone docs engine.\n\n## Purpose\n\nShow the minimum moving parts for a Docs Engine site.\n\n## When To Use It\n\nUse this example when you need a starter docs tree, a starter config, and a safe place to test extensions.\n\n## Prerequisites\n\n- Node.js available locally\n- a docs-engine config file\n- one content folder with markdown pages\n\n## Exact Steps\n\n1. review the example config\n2. add or edit markdown in `docs/public`\n3. run the docs-engine build\n4. open the generated docs output\n\n## Expected Outcome\n\n- a built `docs.qdoc`\n- a generated `docs-manifest.json`\n- extension artifacts when extensions are enabled\n\n## Failure Cases / Recovery\n\n- if the build fails, check the config path first\n- if the extension report shows violations, update the markdown or the local policy file\n- if the runtime does not load, verify the generated assets are present\n\n## Related Links\n\n- [Install](#/getting-started/overview/install)",
+        "updatedAt": "2026-04-21T00:34:10.248Z",
+        "author": "Example Docs Team"
+      }
+    }
+  },
+  "index": {
+    "pages": {
+      "getting-started/basics/install": {
+        "tokens": "install the engine and point it at your markdown content.",
+        "summary": "# Install Install the engine and point it at your markdown content."
+      },
+      "getting-started/basics/author": {
+        "tokens": "author example docs team book updated 2026-04-21",
+        "summary": "# Author **Author:** Example Docs Team **Book Updated:** 2026-04-21"
+      }
+    }
+  },
+  "dochashes": {
+    "getting-started/basics/install": "dffb03f58a5d931b",
+    "getting-started/basics/author": "fc53b1bfa918fd01"
+  }
+}

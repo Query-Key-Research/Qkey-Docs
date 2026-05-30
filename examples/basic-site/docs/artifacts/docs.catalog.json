@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-05-30T17:03:19.682Z",
+  "entries": [
+    {
+      "kind": "book",
+      "slug": "getting-started",
+      "title": "Getting Started",
+      "sourceFiles": [],
+      "updatedAt": "2026-04-21T00:34:10.248Z",
+      "author": "Example Docs Team",
+      "body": "\n\n# Getting Started\n\nThis is a small example site for the standalone docs engine.\n\n## Purpose\n\nShow the minimum moving parts for a Docs Engine site.\n\n## When To Use It\n\nUse this example when you need a starter docs tree, a starter config, and a safe place to test extensions.\n\n## Prerequisites\n\n- Node.js available locally\n- a docs-engine config file\n- one content folder with markdown pages\n\n## Exact Steps\n\n1. review the example config\n2. add or edit markdown in `docs/public`\n3. run the docs-engine build\n4. open the generated docs output\n\n## Expected Outcome\n\n- a built `docs.qdoc`\n- a generated `docs-manifest.json`\n- extension artifacts when extensions are enabled\n\n## Failure Cases / Recovery\n\n- if the build fails, check the config path first\n- if the extension report shows violations, update the markdown or the local policy file\n- if the runtime does not load, verify the generated assets are present\n\n## Related Links\n\n- [Install](#/getting-started/overview/install)\n"
+    },
+    {
+      "kind": "page",
+      "slug": "getting-started/install",
+      "title": "Install",
+      "chapter": "Basics",
+      "chapterOrder": 1,
+      "order": 1,
+      "sourceFile": "getting-started/install.md",
+      "updatedAt": "2026-04-21T00:34:10.247Z",
+      "author": "Docs Team",
+      "body": "\n\n# Install\n\nInstall the engine and point it at your markdown content.\n"
+    }
+  ]
+}
